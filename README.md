@@ -1,17 +1,22 @@
 Hi — **Sai Sharan Karam**
 
-**Software Development Engineer** · Bellevue, WA · [Email](mailto:saisharank2008@gmail.com) · [Portfolio](https://saisharankaram-github-io.vercel.app) · [LinkedIn](https://www.linkedin.com/in/saisharank)
+**Software Development Engineer** · Seattle, WA · Open to relocating · [Email](mailto:saisharank2008@gmail.com) · [Portfolio](https://saisharankaram-github-io.vercel.app) · [LinkedIn](https://www.linkedin.com/in/saisharankaram)
 
-Onsite at a startup, I work as a tactical generalist: Java services and API contracts; an ML platform on MLflow so scientists can develop, test, train, run, and deploy models; and data-processing pipelines that handle millions of records. I integrate that ML platform with the pipeline infrastructure.
+I work as a tactical generalist: Java services and API contracts; an ML platform on MLflow so scientists can develop, test, train, run, and deploy models; and data-processing pipelines that handle millions of records. I integrate that ML platform with the pipeline infrastructure.
 
 ---
 
 ## Experience
 
-- **Software Development Engineer**, Auger Inc. — Jan 2026–Aug 2026 · Bellevue, WA (onsite)
-- **Software Developer**, Quadrant (client: Auger) — May 2025–Jan 2026
-- **Software Engineer**, Infor — Jul 2019–Aug 2022
-- **Software Developer (freelance)**, Wedigma — 2022–2024
+- **Software Development Engineer**, Auger Inc. — May 2025–Aug 2026 (contractor May–Nov 2025, full-time Dec 2025–Aug 2026)
+- **Software Engineer**, Quadrant — Oct 2024–Apr 2025
+- **Software Engineer, Associate**, Infor — Jul 2019–Aug 2022
+
+---
+
+## Education
+
+- **MS Computer Science**, Troy University — Aug 2022–May 2024
 
 ---
 
